@@ -1,4 +1,5 @@
 import sys
+import streamlit as st
 import os
 import requests
 from PyQt5.QtWidgets import (QApplication, QMainWindow, QWidget, QVBoxLayout, 
@@ -18,8 +19,7 @@ class Theme:
         "ACCENT": "#0095FF",
         "INPUT_BG": "#202B3B",
         "ICON_COLOR": "#FFD700"
-    }
-    
+    }    
     LIGHT = {
         "BG": "#F0F2F5",
         "PANEL": "#FFFFFF",
@@ -248,6 +248,7 @@ class MainApp(QMainWindow):
             api_key = ""
 
         self.API_KEY = api_key or "11701835c44dbad87391f18bd3106b9f"
+        # Note: Consider using apikey.txt in the project root for easier updates
         
         self.resize(900, 600)
         self.setWindowTitle("Expert Weather App")
